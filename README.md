@@ -104,10 +104,8 @@ The project can be deployed on:
 
 ## Author
 
-**Dheer Shrivastava**  
-Information Technology Student  
+**Dheer Shrivastava**   
 Freelance Web Developer  
-HiveStudio
 
 ---
 
